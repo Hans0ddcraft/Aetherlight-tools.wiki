@@ -1,4 +1,4 @@
-The friends program is a program that builds a list of people in a text file that the program creates. You can then view the text file under C:/users/(user). Development on this file will continue to help improve this program.
+The friends program is a program that builds a list of people in a text file that the program creates. You can then view the text file under the directory in which you have the .py file.
 
 ### Installation
 
@@ -22,7 +22,6 @@ The program runs until the user quits the game.
 ***
 If you could aid in developing new features that would be highly appreciated. Desired and upcoming features are:
 
-* The creation of the text file in the current directory instead of the user's directory.
 * Feedback if the user is right clicking a person who is already a friend. (Currently the duplicate person is not added to the 'friends' text file, but there is no feedback)
 
 If you wish for any more features, but do not know how to create them tell me on [Issues](https://github.com/Hans0ddcraft/Aetherlight-tools/issues) or learn python. (I recommend this course on Udemy: https://www.udemy.com/complete-python-bootcamp/ It is very understandable and has a good instructor.)
