@@ -8,4 +8,4 @@ Some of the programs include a self extracting executable file that can be run o
 
 Your input on improving each program is much appreciated.
 
-(I am not responsible to any damage caused by these programs.)
+(I am not responsible for any damage caused by these programs.)
