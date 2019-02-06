@@ -3,7 +3,7 @@ The friends program is a program that builds a list of people in a text file tha
 ### Installation
 
 ***
-This program runs just like a normal python file. It does not include an executable, therefore [python](https://www.python.org/) must be [downloaded](https://www.python.org/downloads/) and installed before you can run this program. To run:
+This program runs just like a normal python file. It does not include an executable, therefore [python](https://www.python.org/) must be [downloaded](https://www.python.org/downloads/windows/) and [installed](https://docs.python.org/3/using/windows.html#installation-steps) before you can run this program. To run:
 ```
 python (path_to)/friends-beta-version/friends.py
 ```
